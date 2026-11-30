@@ -80,6 +80,7 @@ return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JS
 <p>{"Compare the full arrangement with the alternative. That alternative may be an internal hire, a different provider, a smaller scope, or stopping work that no longer justifies its cost."}</p>
 <p>{"A useful review looks at provider fees, internal management and review time, rework, transition costs, and the consequences of missed commitments. Avoid attaching invented dollar values to inconvenience. Use recorded costs and reasonable estimates that you can explain."}</p>
 <p>{"Cost savings are a legitimate goal. They become misleading when the comparison treats your own time as free."}</p>
+<p>{"For a worked comparison that includes internal management time and rework, see "}<Link href="/offshore-team-cost-savings">{"how to measure offshore team cost savings"}</Link>{"."}</p>
 <h2>{"3. The provider was selected for a different job"}</h2>
 <p>{"A provider can be competent and still be wrong for the assignment. High-volume processing, specialist analysis, customer conversations, and operational management require different capabilities."}</p>
 <p>{"Ask for evidence from work comparable to yours. A presentation about capacity is not the same as demonstrating how the team handles an exception, checks accuracy, or maintains coverage when a key person is absent."}</p>
@@ -118,3 +119,4 @@ return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JS
 <Link className="button" href="/contact">Let's talk about your situation</Link>
 </article></main><SiteFooter /></>;
 }
+

@@ -68,6 +68,7 @@ export default function GlobalTeams() {
                 teams, outsourcing partners, and the operating design connecting
                 them.
               </p>
+              <p><Link className="text-link inline-link" href="/offshore-team-cost-savings">Measure the cost of your current offshore operation.</Link></p>
             </div>
             <div className="service-item">
               <h3>Define authority &amp; accountability</h3>
@@ -139,3 +140,4 @@ export default function GlobalTeams() {
     </>
   );
 }
+
