@@ -213,6 +213,7 @@ export default function WhyOffshoreTeamsFail() {
               </div>
             </div>
           </div>
+          <p style={{ marginTop: 32 }}>To examine the financial effect of these management demands, review <Link className="text-link inline-link" href="/offshore-team-cost-savings">what your offshore operation actually costs</Link>.</p>
         </section>
 
         <section className="content-block light-section">
@@ -379,3 +380,4 @@ export default function WhyOffshoreTeamsFail() {
     </>
   );
 }
+
