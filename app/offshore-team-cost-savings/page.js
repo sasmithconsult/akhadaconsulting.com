@@ -92,6 +92,7 @@ export default function OffshoreCostSavingsPage() {
 <p>{"Then choose a period with enough completed work to examine."}</p>
 <p>{"Compare similar work at a similar standard. Five hundred simple requests are not equivalent to five hundred complex cases. A lower cost means little if the team has quietly stopped handling the difficult work."}</p>
 <p>{"Record the volume, work mix, quality standard, and delivery expectation beside the cost. If those changed, explain the difference."}</p>
+<p>{"To make acceptance more specific, "}<Link href="/reviewing-offshore-work">review the work with the person who will use it</Link>{"."}</p>
 <h2>{"Separate the invoice from the cost of getting finished work"}</h2>
 <p>{"For the work you selected, examine four things."}</p>
 <p><strong>{"What you pay the offshore operation."}</strong>{" Include the provider fee or employment costs, along with tools, access, and other expenses specific to the arrangement. Do not add an expense separately if it is already included in the provider's price."}</p>
