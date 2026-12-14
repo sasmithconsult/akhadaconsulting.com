@@ -40,6 +40,17 @@ export default function OffshorePage() {
 
 
 
+        <div className={styles.videoEmbed}>
+          <iframe
+            src="https://api.riverside.fm/embeddable-components/embedded-assets/public/HDBSj-RN9TpO"
+            title="Akhada Consulting Focus Offer"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+            loading="lazy"
+          />
+        </div>
+
         <BookingButton>Book a Confidential Consultation</BookingButton>
         <p className={styles.note}>A free, confidential 30-minute conversation. No preparation required.</p>
         <div className={styles.rule} />
