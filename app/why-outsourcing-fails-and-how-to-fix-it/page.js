@@ -91,6 +91,7 @@ return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JS
 <p>{"Check whether measures encourage the result you want. Speed without accuracy can create rework. Volume without usefulness can fill a queue with work nobody needs. Availability does not establish ownership."}</p>
 <p>{"Define what counts as complete, who accepts the work, how exceptions are handled, and what happens when the scope changes. Make the dependencies visible too. A provider cannot meet a deadline that depends on information your team has not supplied."}</p>
 <p>{"Both parties need a fair basis for accountability. That includes the business meeting its own commitments."}</p>
+<p><Link href="/reviewing-offshore-work">Use a real task to check whether the delivered work is useful before accepting it.</Link></p>
 <h2>{"5. Nobody inside the business owns the arrangement"}</h2>
 <p>{"Outsourcing changes who performs the work. It does not remove the need for someone to own the business result."}</p>
 <p>{"Name an internal owner with enough authority to resolve priorities and enough time to manage the relationship. That person should know what is working, what is drifting, and which decisions are waiting."}</p>

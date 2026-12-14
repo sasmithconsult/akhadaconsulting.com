@@ -4,6 +4,7 @@ export default function sitemap() {
     "",
     "/advisory",
     "/insights",
+    "/reviewing-offshore-work",
     "/offshore-team-cost-savings",
     "/founder-keeps-changing-priorities",
     "/why-outsourcing-fails-and-how-to-fix-it",
@@ -27,6 +28,7 @@ export default function sitemap() {
 
   return paths.map((path) => ({
     url: `${base}${path}`,
+    ...(path === "/reviewing-offshore-work" ? { lastModified: "2026-12-14" } : {}),
     ...(path === "/offshore-team-cost-savings" ? { lastModified: "2026-11-30" } : {}),
   }));
 }

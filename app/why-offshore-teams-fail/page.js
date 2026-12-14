@@ -213,6 +213,7 @@ export default function WhyOffshoreTeamsFail() {
               </div>
             </div>
           </div>
+          <p>{"For a practical way to check whether a deliverable supports the intended job, see "}<Link className="text-link inline-link" href="/reviewing-offshore-work">how to review offshore work before calling it done</Link>{"."}</p>
           <p style={{ marginTop: 32 }}>To examine the financial effect of these management demands, review <Link className="text-link inline-link" href="/offshore-team-cost-savings">what your offshore operation actually costs</Link>.</p>
         </section>
 
