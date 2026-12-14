@@ -35,3 +35,7 @@
 .footer a{color:inherit;text-decoration:none}.footer a:hover{text-decoration:underline}
 @media(max-width:620px){.header,.main{width:min(calc(100% - 34px),770px)}.header{padding-top:22px}.tagline{display:none}.main{padding-top:44px;padding-bottom:52px}.issues{grid-template-columns:1fr}.issue{padding:14px 16px}.button{width:100%;min-width:0}.rule{margin:32px 0 26px}.video{border-radius:7px}}
 @media(prefers-reduced-motion:reduce){.button{transition:none}}
+
+.videoEmbed{width:100%;aspect-ratio:16/9;margin:30px auto 7px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#182020}
+.videoEmbed iframe{display:block;width:100%;height:100%;border:0}
+@media(max-width:620px){.videoEmbed{margin-top:24px;border-radius:7px}}
