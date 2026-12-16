@@ -4,7 +4,7 @@ import styles from "./page.module.css";
 
 export const metadata = {
   title: "Offshore Operations Turnaround & Consulting",
-  description: "You invested in an offshore team to get more done, not create more work. Akhada Consulting helps you identify what's holding performance back and what to do next.",
+  description: "Akhada Consulting helps companies diagnose and fix underperforming offshore teams, improve outsourcing performance, and strengthen operational leadership in India and the Philippines.",
   alternates: { canonical: "/offshore" },
   openGraph: {
     title: "You invested in an offshore team to get more done. Not to create more work for yourself.",
@@ -70,6 +70,19 @@ export default function OffshorePage() {
         <p className={styles.subhead}>We can also help you build a new offshore team or provide ongoing operational leadership. We start with your business needs, not a staffing pitch.</p>
         <BookingButton>Book a Confidential Consultation</BookingButton>
         <p className={styles.about}><strong>I&apos;m Scott Smith, Principal Advisor at Akhada Consulting.</strong> I&apos;ve spent decades building and leading teams, including operations across India and the Philippines. I help companies identify what&apos;s limiting their offshore team&apos;s performance and determine what needs to change.</p>
+        <div className={styles.rule} />
+        <section aria-labelledby="offshore-questions">
+          <h2 id="offshore-questions">Common questions about offshore operations</h2>
+          <h3>What does an offshore operations consultant do?</h3>
+          <p>An offshore operations consultant helps companies identify and address problems with outsourced team performance, management, training, workflows, communication, and accountability. Akhada works with business leaders to improve existing operations as well as build and lead new teams.</p>
+          <h3>Can an underperforming offshore team be fixed without replacing it?</h3>
+          <p>Often, yes. Before replacing people or vendors, examine whether the team has clear expectations, sufficient training, decision-making authority, useful feedback, and effective management. An assessment can help determine whether the problem is the operating structure, the team, or both.</p>
+          <h3>Does Akhada work with existing outsourced teams?</h3>
+          <p>Yes. Akhada helps companies improve existing outsourced operations, including teams in India and the Philippines. We start by understanding the current operation and its business objectives rather than assuming that a new staffing provider is necessary.</p>
+          <h3>Where should I start if my outsourced team is struggling?</h3>
+          <p>Start by comparing expected results with actual quality, delivery, cost, and management effort. Read our guide on <Link href="/why-outsourcing-fails-and-how-to-fix-it">why outsourcing fails and how to fix it</Link> or book a free 30-minute consultation to discuss your situation.</p>
+          <p>Learn more about <Link href="/scott-smith">Scott Smith, founder and principal advisor</Link>, and explore our <Link href="/insights">operational leadership insights</Link>.</p>
+        </section>
         <div className={styles.bottom}>
           <h2>Let&apos;s find out what&apos;s keeping your team from delivering.</h2>
           <BookingButton>Book a Confidential Consultation</BookingButton>

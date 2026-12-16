@@ -19,7 +19,7 @@ export default function StructuredData() {
           url: "https://akhadaconsulting.com/images/akhada-favicon.png",
         },
         description:
-          "Principal advisory for founders and executives building leadership capacity, operating clarity, and organizations that function beyond the founder.",
+          "Akhada Consulting helps companies fix underperforming outsourced operations, build high-performing offshore teams, and strengthen operational leadership.",
         email: "scott.smith@akhadaconsulting.com",
         telephone: "+1-602-492-1333",
         founder: { "@id": "https://akhadaconsulting.com/#scott-smith" },
@@ -32,9 +32,17 @@ export default function StructuredData() {
           availableLanguage: "English",
         },
         sameAs: [
-          "https://www.linkedin.com/in/scott8smith/",
           "https://x.com/Akhada_Consult",
         ],
+      },
+      {
+        "@type": "Service",
+        "@id": "https://akhadaconsulting.com/offshore#service",
+        name: "Offshore Operations Turnaround and Consulting",
+        url: "https://akhadaconsulting.com/offshore",
+        serviceType: "Offshore operations consulting",
+        description: "Assessment and improvement of outsourced team performance, leadership, workflows, training, and accountability.",
+        provider: { "@id": "https://akhadaconsulting.com/#organization" },
       },
       {
         "@type": "Person",
@@ -57,6 +65,9 @@ export default function StructuredData() {
           "Organizational execution",
           "Global teams",
           "Offshore teams",
+          "Offshore operations turnarounds",
+          "Outsourcing performance improvement",
+          "Offshore team management in India and the Philippines",
         ],
         sameAs: ["https://www.linkedin.com/in/scott8smith/"],
       },
