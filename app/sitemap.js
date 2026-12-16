@@ -2,6 +2,7 @@ export default function sitemap() {
   const base = "https://akhadaconsulting.com";
   const paths = [
     "",
+    "/offshore",
     "/advisory",
     "/insights",
     "/reviewing-offshore-work",
