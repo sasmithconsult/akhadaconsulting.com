@@ -6,7 +6,7 @@ import CTA from "@/components/CTA";
 export const metadata = {
   title: "Scott Smith | Principal Advisor",
   description:
-    "Meet Scott Smith, founder and Principal Advisor at Akhada Consulting. Scott advises founders and executives on leadership, judgment, execution, and operating capacity.",
+    "Meet Scott Smith, founder and Principal Advisor at Akhada Consulting. Scott helps companies improve outsourced operations, build offshore teams, and strengthen operational leadership.",
   alternates: { canonical: "/scott-smith" },
   openGraph: {
     url: "https://akhadaconsulting.com/scott-smith",
@@ -67,9 +67,7 @@ export default function ScottSmithPage() {
         title="Scott Smith"
       >
         <p>
-          Scott advises founders and executives when growth, pressure, or
-          complexity has outpaced the leadership and operating capacity around
-          them.
+          Scott helps founders and executives fix underperforming outsourced operations, build offshore teams, and strengthen operational leadership.
         </p>
       </PageHero>
 
@@ -85,10 +83,7 @@ export default function ScottSmithPage() {
               to lead than it was to build.
             </p>
             <p className="muted">
-              His experience includes building and leading teams across the
-              United States and India, working across global delivery
-              environments, and helping leaders clarify decisions, ownership,
-              management expectations, and execution.
+              His experience includes 15 years working with teams in India, three years living there, and experience leading teams in the Philippines. He helps leaders clarify decisions, ownership, management expectations, and execution across global operations.
             </p>
           </div>
           <figure className="principal-portrait">
@@ -136,8 +131,8 @@ export default function ScottSmithPage() {
                 Applying deep experience across India and global delivery to
                 help organizations use international capacity deliberately.
               </p>
-              <Link className="text-link" href="/execution/global-teams">
-                Explore global teams →
+              <Link className="text-link" href="/offshore">
+                Explore offshore operations →
               </Link>
             </div>
             <div className="service-item">
