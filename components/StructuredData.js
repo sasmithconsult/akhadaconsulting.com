@@ -38,10 +38,11 @@ export default function StructuredData() {
       {
         "@type": "Service",
         "@id": "https://akhadaconsulting.com/offshore#service",
-        name: "Offshore Operations Turnaround and Consulting",
+        name: "Offshore Team Turnaround Consulting",
         url: "https://akhadaconsulting.com/offshore",
-        serviceType: "Offshore operations consulting",
-        description: "Assessment and improvement of outsourced team performance, leadership, workflows, training, and accountability.",
+        serviceType: "Offshore team turnaround consulting",
+        description:
+          "Akhada Consulting helps companies assess and improve the performance of existing offshore teams, including teams in India and the Philippines.",
         provider: { "@id": "https://akhadaconsulting.com/#organization" },
       },
       {
