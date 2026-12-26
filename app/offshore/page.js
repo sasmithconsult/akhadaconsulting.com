@@ -93,6 +93,30 @@ export default function OffshorePage() {
           on management, ownership, and delivery across locations.
         </p>
         <div className={styles.rule} />
+        <section aria-labelledby="offshore-case-study">
+          <p className={styles.eyebrow}>From Scott&apos;s operating experience</p>
+          <h2 id="offshore-case-study">
+            From about 10% to 50% of one product line&apos;s volume
+          </h2>
+          <p className={styles.subhead}>
+            Our production team had developed a way of working that delivered
+            good results. An internal partner needed to understand how we did
+            it, and we had kept those methods within our team. I sat down with
+            him, walked him through how we ran production, and shared what we
+            had learned. After we started sharing that information, our team
+            went from handling about 10% of the organization&apos;s volume for
+            that product line to 50%.
+          </p>
+          <h3>What changed when customer service worked directly with production?</h3>
+          <p className={styles.subhead}>
+            In a separate pilot, I had customer service send quick-turnaround
+            jobs straight to the offshore production team. The team sent
+            completed work straight back to customer service. Quality improved
+            and jobs came back faster. The people doing the work had a direct
+            line to the people who understood what the customer needed.
+          </p>
+        </section>
+        <div className={styles.rule} />
         <section aria-labelledby="offshore-questions">
           <h2 id="offshore-questions">Common questions about offshore operations</h2>
           <h3>What does an offshore operations consultant do?</h3>
