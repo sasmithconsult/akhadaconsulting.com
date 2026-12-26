@@ -117,7 +117,7 @@ return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JS
 <p>If you are not yet sure outsourcing is the issue, start with <Link href="/how-to-find-the-real-constraint">How to Find the Real Constraint in a Growing Company</Link>.</p>
 <h2>Let's talk about the arrangement that is not working.</h2>
 <p>If outsourcing has left you carrying more work instead of less, let's have a conversation about what is happening and what needs to change.</p>
-<Link className="button" href="/contact">Let's talk about your situation</Link>
+<Link className="button" href="/offshore">Explore offshore team turnaround consulting</Link>
 </article></main><SiteFooter /></>;
 }
 
