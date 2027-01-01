@@ -180,6 +180,7 @@ export default function HowToFindTheRealConstraint() {
             </Link>
             .
           </p>
+          <p>For a practical offshore example, <Link className="text-link inline-link" href="/offshore-team-key-person-dependency">test coverage beyond the usual owner</Link>.</p>
         </section>
 
         <section className="content-block split">

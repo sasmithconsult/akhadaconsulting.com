@@ -5,6 +5,7 @@ export default function sitemap() {
     "/offshore",
     "/advisory",
     "/insights",
+    "/offshore-team-key-person-dependency",
     "/reviewing-offshore-work",
     "/offshore-team-cost-savings",
     "/founder-keeps-changing-priorities",
@@ -29,6 +30,7 @@ export default function sitemap() {
 
   return paths.map((path) => ({
     url: `${base}${path}`,
+    ...(path === "/offshore-team-key-person-dependency" ? { lastModified: "2026-12-31" } : {}),
     ...(path === "/reviewing-offshore-work" ? { lastModified: "2026-12-14" } : {}),
     ...(path === "/offshore-team-cost-savings" ? { lastModified: "2026-11-30" } : {}),
   }));

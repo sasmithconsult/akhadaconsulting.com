@@ -17,6 +17,7 @@ export const metadata = {
 };
 
 const insights = [
+  {"category":"Offshore Continuity","title":"When Your Offshore Team Depends on One Person","description":"Test whether another person can carry critical offshore work, close gaps in access and judgment, and agree on realistic coverage before an absence.","href":"/offshore-team-key-person-dependency"},
   {"category": "Offshore Delivery", "title": "How to Review Offshore Work Before Calling It Done", "description": "Check whether offshore deliverables support the real job, distinguish corrections from new requests, and make acceptance a clear decision.", "href": "/reviewing-offshore-work"},
   {"category": "Offshore Economics", "title": "Is Your Offshore Team Actually Saving Money?", "description": "Compare the invoice, internal management time, rework, and accepted output to understand what your offshore operation really costs.", "href": "/offshore-team-cost-savings"},
   {"category": "Execution Discipline", "title": "When the Founder Keeps Changing Priorities", "description": "When urgent work interrupts existing commitments, decide what moves, shrinks, or stops and tell the people affected.", "href": "/founder-keeps-changing-priorities"},
