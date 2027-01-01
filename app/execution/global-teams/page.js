@@ -84,6 +84,7 @@ export default function GlobalTeams() {
                 distance, culture, time zones, and the realities of distributed
                 work.
               </p>
+              <p><Link className="text-link inline-link" href="/offshore-team-key-person-dependency">Make backup coverage practical</Link> before a key team member is unavailable.</p>
             </div>
           </div>
         </section>

@@ -162,6 +162,7 @@ export default function WhyOffshoreTeamsFail() {
                 and undocumented exceptions. The team is expected to create
                 consistency from inconsistent inputs.
               </p>
+              <p>If delivery depends on one person interpreting those handoffs, <Link className="text-link inline-link" href="/offshore-team-key-person-dependency">test whether someone else can carry the work</Link>.</p>
             </div>
             <div className="service-item">
               <h3>Management is delegated to the vendor</h3>
